@@ -1,0 +1,6 @@
+{
+  "name": "AI Short Video Studio",
+  "description": "Platform pembuatan short video (TikTok/Reels/Shorts) otomatis dengan asisten konten AI, pembuat papan cerita (storyboard), visual kustom, sulih suara (voiceover) natural, dan editor otomatis terintegrasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
